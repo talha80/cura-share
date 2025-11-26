@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appID": "Z7C6WGUFHJ.com.cura.curaWellness",
+        "paths": ["/r*", "/r/*"]
+      }
+    ]
+  }
+}
